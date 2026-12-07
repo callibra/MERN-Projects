@@ -13,10 +13,8 @@
 
 <div align="left">
     <p>• 🖥️ <span align="center">Santa Claus — Holiday Web App</span>&nbsp;
-    <a href="#" title="Santa Claus Holiday Web App">
-       <img src="https://img.shields.io/badge/Preview-E868A6?logo=googlechrome&logoColor=fff&style=for-the-badge" height="28" style="vertical-align: middle;"/>
-    </a>
-    </p>
+    <a href="https://holidaywebapp.netlify.app" title="Santa Claus Holiday Web App">
+       <img src="https://img.shields.io/badge/Preview-E55E68D?logo=googlechrome&logoColor=fff&style=for-the-badge" height="28" style="vertical-align: middle;"/></a></p>
 </div>
 
 <h2 align="left">Features: ✨</h2>
