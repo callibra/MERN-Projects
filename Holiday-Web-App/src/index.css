@@ -123,6 +123,12 @@
   animation: martin-card-star 2.6s ease-in-out infinite;
 }
 
+.martin-card-moon {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: martin-card-moon 3.8s ease-in-out infinite;
+}
+
 .martin-card-santa {
   transform-box: fill-box;
   transform-origin: center bottom;
@@ -165,6 +171,15 @@
   }
 }
 
+@keyframes martin-card-moon {
+  0%, 100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(2deg);
+  }
+}
+
 @keyframes martin-card-santa {
   0%, 100% {
     transform: translateY(0);
@@ -204,6 +219,7 @@
   .martin-card-snow,
   .martin-card-light,
   .martin-card-star,
+  .martin-card-moon,
   .martin-card-santa {
     animation: none;
   }

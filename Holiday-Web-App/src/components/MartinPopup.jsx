@@ -59,6 +59,11 @@ function MartinGreetingCard({ lang }) {
           <stop offset="0%" stopColor="#fff3bd" stopOpacity=".9" />
           <stop offset="100%" stopColor="#fff3bd" stopOpacity="0" />
         </radialGradient>
+        <linearGradient id="martin-card-moonlight" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#fffde7" />
+          <stop offset="55%" stopColor="#ffe58a" />
+          <stop offset="100%" stopColor="#fbbf24" />
+        </linearGradient>
         <linearGradient id="martin-card-santa-coat" x1="0" y1="0" x2="1" y2="1">
           <stop offset="0%" stopColor="#f04452" />
           <stop offset="100%" stopColor="#a80f2b" />
@@ -74,9 +79,21 @@ function MartinGreetingCard({ lang }) {
 
       <rect width="960" height="540" fill="url(#martin-card-sky)" />
       <circle cx="480" cy="260" r="220" fill="url(#martin-card-glow)" opacity=".55" />
-      <g transform="translate(40 -40)">
-        <circle cx="816" cy="116" r="37" fill="#fff5c2" opacity=".92" />
-        <circle cx="832" cy="104" r="36" fill="#275b91" />
+      <g className="martin-card-moon">
+        <g transform="translate(790 38)">
+          <circle cx="10.5" cy="12" r="15" fill="url(#martin-card-glow)" opacity=".8" transform="scale(4)" />
+          <path
+            d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.463.402.807a6.5 6.5 0 0 0 8.268 8.268c.344-.215.829-.003.807.397z"
+            fill="url(#martin-card-moonlight)"
+            stroke="#fff4c2"
+            strokeWidth=".45"
+            transform="scale(4)"
+          />
+          <circle cx="7.5" cy="9" r=".8" fill="#f3bd4d" opacity=".65" transform="scale(4)" />
+          <circle cx="10" cy="15.5" r=".55" fill="#f3bd4d" opacity=".55" transform="scale(4)" />
+        </g>
+        <path d="m883 57 3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#fff6c9" className="martin-card-star" />
+        <path d="m786 96 2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#ffe58a" className="martin-card-star" />
       </g>
 
       <g fill="#fff" opacity=".9">
