@@ -84,7 +84,7 @@ export const en = {
   lightsOn: 'Turn lights on ✨',
   decorateAll: '🎁 Decorate the whole tree!',
   startOver: 'Start over',
-  footerIntro: 'Made with love for all kids •',
+  footerIntro: 'Made with love for all kids ❤️',
   footerGreeting: 'Happy New Year! 🎅🎄✨',
   martinSubtitle:
     'Happy New Year & Merry Holidays!',

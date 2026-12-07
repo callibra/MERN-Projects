@@ -84,7 +84,7 @@ export const mk = {
   lightsOn: 'Вклучи светилки ✨',
   decorateAll: '🎁 Украси ја цела елка!',
   startOver: 'Почни од почеток',
-  footerIntro: 'Направено со љубов за сите дечиња •',
+  footerIntro: 'Направено со љубов за сите дечиња ❤️',
   footerGreeting: 'Среќна Нова Година! 🎅🎄✨',
   martinSubtitle:
     'Среќна Нова Година и весели празници!',
