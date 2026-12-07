@@ -59,6 +59,14 @@ function MartinGreetingCard({ lang }) {
           <stop offset="0%" stopColor="#fff3bd" stopOpacity=".9" />
           <stop offset="100%" stopColor="#fff3bd" stopOpacity="0" />
         </radialGradient>
+        <linearGradient id="martin-card-santa-coat" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stopColor="#f04452" />
+          <stop offset="100%" stopColor="#a80f2b" />
+        </linearGradient>
+        <linearGradient id="martin-card-santa-fur" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor="#fff" />
+          <stop offset="100%" stopColor="#d9edf2" />
+        </linearGradient>
         <filter id="martin-card-shadow" x="-30%" y="-30%" width="160%" height="160%">
           <feDropShadow dx="0" dy="4" stdDeviation="4" floodColor="#082f49" floodOpacity=".45" />
         </filter>
@@ -122,24 +130,41 @@ function MartinGreetingCard({ lang }) {
       </g>
 
       <g className="martin-card-santa" filter="url(#martin-card-shadow)">
-        <ellipse cx="756" cy="450" rx="88" ry="15" fill="#82b8cd" opacity=".55" />
-        <path d="M675 443c4-82 31-126 81-126s77 44 81 126z" fill="#c91f36" />
-        <rect x="679" y="419" width="154" height="25" rx="12" fill="#fff" />
-        <rect x="710" y="387" width="92" height="17" rx="8" fill="#651b2b" />
-        <rect x="747" y="383" width="22" height="24" rx="4" fill="#f7cf62" />
-        <ellipse cx="756" cy="292" rx="56" ry="50" fill="#f6c39b" />
-        <g transform="translate(-8 -14)">
-          <path d="M711 281c6-49 57-68 94-35l7 30c-31-16-67-18-101 5z" fill="#ce2439" />
-          <path d="M716 274c29-12 62-11 98 0l-2 15c-35-9-66-9-94 1z" fill="#fff" />
-          <circle cx="811" cy="245" r="13" fill="#fff" />
-        </g>
-        <circle cx="738" cy="293" r="5" fill="#26354a" />
-        <circle cx="775" cy="293" r="5" fill="#26354a" />
-        <path d="M726 313c8 35 23 54 48 54s40-19 48-54c-15 15-32 19-48 18s-33-3-48-18z" fill="#fff" transform="translate(-8 0)" />
-        <ellipse cx="756" cy="311" rx="10" ry="8" fill="#e94a50" />
-        <path d="M742 337q14 11 28 0" fill="none" stroke="#a73b37" strokeWidth="4" strokeLinecap="round" />
-        <path d="M680 339q-36 7-43 38l18 13q18-20 40-24" fill="#c91f36" />
-        <circle cx="652" cy="389" r="15" fill="#fff" />
+        <ellipse cx="765" cy="475" rx="101" ry="13" fill="#82b8cd" opacity=".55" />
+        <path d="M714 422h43v39h-43zM774 422h43v39h-43z" fill="#a91630" />
+        <path d="M710 449h48v16c0 8-7 13-16 13h-33c-8 0-13-5-13-12s5-13 14-17z" fill="#26354a" />
+        <path d="M773 449h48l14 17c5 7 0 12-9 12h-34c-9 0-16-5-16-13z" fill="#26354a" />
+        <path d="M704 350c-25-10-42-30-56-61l-25 16c10 39 34 66 69 81z" fill="url(#martin-card-santa-coat)" />
+        <path d="m649 286 18-11 18 23-19 15z" fill="url(#martin-card-santa-fur)" />
+        <path d="M640 273c-9-5-20-1-24 8-4 8 1 17 10 20l15 5 13-13-4-15z" fill="#f6c39b" />
+        <path d="M826 344c23-16 34-38 38-66l-29-8c-9 27-25 44-48 55z" fill="url(#martin-card-santa-coat)" />
+        <path d="m828 271 24-9 15 25-24 10z" fill="url(#martin-card-santa-fur)" />
+        <path d="M849 254c2-10 12-16 21-12 9 3 12 13 7 21l-8 14-18 2-8-15z" fill="#f6c39b" />
+        <path d="M679 455c1-69 17-111 48-130 21-13 55-13 76 0 31 19 47 61 48 130-55 27-117 27-172 0z" fill="url(#martin-card-santa-coat)" />
+        <path d="M752 328h26v128h-26z" fill="url(#martin-card-santa-fur)" />
+        <path d="M681 435c53 20 115 20 168 0l2 21c-55 26-117 26-172 0z" fill="url(#martin-card-santa-fur)" />
+        <path d="M687 391h156v23H687z" fill="#542633" />
+        <rect x="751" y="386" width="28" height="33" rx="5" fill="#f6cf62" />
+        <rect x="758" y="393" width="14" height="19" rx="2" fill="#8b5a27" />
+        <circle cx="792" cy="365" r="4" fill="#ffe58a" />
+        <circle cx="792" cy="381" r="4" fill="#ffe58a" />
+        <ellipse cx="765" cy="258" rx="58" ry="59" fill="#f6c39b" />
+        <ellipse cx="710" cy="263" rx="10" ry="15" fill="#edb18e" />
+        <ellipse cx="820" cy="263" rx="10" ry="15" fill="#edb18e" />
+        <path d="M711 255c-14 17-8 39 10 45l16-22zM819 255c14 17 8 39-10 45l-16-22z" fill="url(#martin-card-santa-fur)" />
+        <path d="M719 278c-5 29 3 57 23 73 13 11 34 11 47 0 20-16 28-44 23-73-14 12-29 17-46 17s-33-5-47-17z" fill="url(#martin-card-santa-fur)" />
+        <path d="M738 251q9-8 18 0M774 251q9-8 18 0" fill="none" stroke="#75443b" strokeWidth="4" strokeLinecap="round" />
+        <ellipse cx="747" cy="264" rx="4" ry="6" fill="#26354a" />
+        <ellipse cx="783" cy="264" rx="4" ry="6" fill="#26354a" />
+        <circle cx="748" cy="262" r="1.5" fill="#fff" />
+        <circle cx="784" cy="262" r="1.5" fill="#fff" />
+        <ellipse cx="765" cy="281" rx="9" ry="7" fill="#e94a50" />
+        <path d="M765 283c-13-15-29-10-31 2 7 9 19 12 31 5 12 7 24 4 31-5-2-12-18-17-31-2z" fill="#fff" stroke="#d9edf2" strokeWidth="2" />
+        <path d="M754 299q11 8 22 0" fill="none" stroke="#a73b37" strokeWidth="3" strokeLinecap="round" />
+        <path d="M708 226c3-39 24-68 57-78 27-8 56 6 65 34l9 40c-43-18-88-18-131 4z" fill="url(#martin-card-santa-coat)" />
+        <path d="M706 221c39-16 84-17 135-1l-2 21c-49-15-92-14-131 4z" fill="url(#martin-card-santa-fur)" />
+        <circle cx="831" cy="171" r="17" fill="url(#martin-card-santa-fur)" />
+        <path d="M717 227c13 4 24 3 34-3" fill="none" stroke="#ff8990" strokeWidth="4" strokeLinecap="round" opacity=".8" />
       </g>
 
       {CARD_SNOW.map((flake, index) => (
