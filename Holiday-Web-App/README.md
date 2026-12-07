@@ -5,7 +5,7 @@
 
 <br>
 
-<img width="1920" height="1080" alt="Capture" src="https://github.com/user-attachments/assets/c9965d7b-29d1-470b-a89f-a93d8a047503" />
+<img width="1920" height="1080" alt="holiday-web-app" src="https://github.com/user-attachments/assets/b9b00855-57e8-4eca-a6db-82f5eb5a63ac" />
 
 <br>
 
