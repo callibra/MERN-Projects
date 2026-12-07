@@ -199,12 +199,12 @@ export default function YouTubeMusicSection({
   };
 
   return (
-    <div className="rounded-3xl border-4 border-rose-300/60 bg-gradient-to-br from-rose-950/95 via-slate-900/95 to-red-950/95 p-5 text-white shadow-2xl sm:p-8">
+    <div className="w-full min-w-0 overflow-hidden rounded-3xl border-4 border-rose-300/60 bg-gradient-to-br from-rose-950/95 via-slate-900/95 to-red-950/95 p-3 text-white shadow-2xl sm:p-8">
       <div className="mb-6 flex items-center gap-3">
-        <div className="flex h-12 w-12 items-center justify-center rounded-2xl bg-red-600 text-white shadow">
+        <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-red-600 text-white shadow">
           <Youtube className="h-7 w-7" />
         </div>
-        <div>
+        <div className="min-w-0">
           <h2 className="font-display text-2xl font-extrabold text-amber-200 sm:text-3xl">
             {t.ytTitle}
           </h2>
@@ -214,9 +214,9 @@ export default function YouTubeMusicSection({
         </div>
       </div>
 
-      <div className="grid gap-6 lg:grid-cols-12">
+      <div className="grid min-w-0 gap-6 lg:grid-cols-12">
         {/* Видео плеер */}
-        <div className="lg:col-span-7">
+        <div className="min-w-0 lg:col-span-7">
           <div className="overflow-hidden rounded-2xl border-2 border-amber-300/50 bg-black shadow-xl">
             <div className="relative aspect-video w-full">
               <div ref={playerContainerRef} className="h-full w-full" />
@@ -235,12 +235,12 @@ export default function YouTubeMusicSection({
             </div>
           </div>
 
-          <div className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-2xl bg-white/10 px-4 py-3">
-            <div>
+          <div className="mt-3 flex min-w-0 flex-col justify-between gap-2 rounded-2xl bg-white/10 px-3 py-3 sm:flex-row sm:items-center sm:px-4">
+            <div className="min-w-0 flex-1">
               <span className="text-xs font-extrabold text-amber-300 uppercase">
                 {t.ytNowPlaying}
               </span>
-              <p className="text-sm font-extrabold text-white sm:text-base">
+              <p className="truncate text-sm font-extrabold text-white sm:text-base">
                 {selected.emoji} {lang === 'mk' ? selected.titleMk : selected.titleEn} —{' '}
                 <span className="text-rose-200">{selected.artist}</span>
               </p>
@@ -254,7 +254,7 @@ export default function YouTubeMusicSection({
               href={`https://www.youtube.com/watch?v=${selected.videoId}`}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 rounded-xl bg-red-600 px-3 py-1.5 text-xs font-extrabold text-white transition hover:bg-red-500"
+              className="inline-flex shrink-0 self-start items-center gap-1.5 rounded-xl bg-red-600 px-3 py-1.5 text-xs font-extrabold text-white transition hover:bg-red-500 sm:self-center"
             >
               <ExternalLink className="h-3.5 w-3.5" />
               YouTube
@@ -268,7 +268,7 @@ export default function YouTubeMusicSection({
         </div>
 
         {/* Листа со 10 најслушани песни */}
-        <div className="lg:col-span-5">
+        <div className="min-w-0 lg:col-span-5">
           <p className="mb-2 text-xs font-extrabold tracking-wider text-amber-200 uppercase">
             {t.ytPlaylistLabel}
           </p>

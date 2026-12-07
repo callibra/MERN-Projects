@@ -159,7 +159,7 @@ export default function App() {
           <TreeDecorator t={t} />
         </section>
 
-        <section ref={videosRef} className="mx-auto max-w-4xl scroll-mt-20 px-4">
+        <section ref={videosRef} className="mx-auto max-w-4xl scroll-mt-20 px-3 sm:px-4">
           <YouTubeMusicSection
             t={t}
             lang={lang}
