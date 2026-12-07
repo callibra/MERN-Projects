@@ -66,7 +66,7 @@ function MartinGreetingCard({ lang }) {
 
       <rect width="960" height="540" fill="url(#martin-card-sky)" />
       <circle cx="480" cy="260" r="220" fill="url(#martin-card-glow)" opacity=".55" />
-      <g transform="translate(12 -12)">
+      <g transform="translate(32 -32)">
         <circle cx="816" cy="116" r="37" fill="#fff5c2" opacity=".92" />
         <circle cx="832" cy="104" r="36" fill="#275b91" />
       </g>
@@ -128,14 +128,14 @@ function MartinGreetingCard({ lang }) {
         <rect x="710" y="387" width="92" height="17" rx="8" fill="#651b2b" />
         <rect x="747" y="383" width="22" height="24" rx="4" fill="#f7cf62" />
         <ellipse cx="756" cy="292" rx="56" ry="50" fill="#f6c39b" />
-        <g transform="translate(-8 0)">
+        <g transform="translate(-8 -8)">
           <path d="M711 281c6-49 57-68 94-35l7 30c-31-16-67-18-101 5z" fill="#ce2439" />
           <path d="M716 274c29-12 62-11 98 0l-2 15c-35-9-66-9-94 1z" fill="#fff" />
           <circle cx="811" cy="245" r="13" fill="#fff" />
         </g>
         <circle cx="738" cy="293" r="5" fill="#26354a" />
         <circle cx="775" cy="293" r="5" fill="#26354a" />
-        <path d="M726 313c8 35 23 54 48 54s40-19 48-54c-15 15-32 19-48 18s-33-3-48-18z" fill="#fff" transform="translate(-8 0)" />
+        <path d="M726 313c8 35 23 54 48 54s40-19 48-54c-15 15-32 19-48 18s-33-3-48-18z" fill="#fff" transform="translate(-4 0)" />
         <ellipse cx="756" cy="311" rx="10" ry="8" fill="#e94a50" />
         <path d="M742 337q14 11 28 0" fill="none" stroke="#a73b37" strokeWidth="4" strokeLinecap="round" />
         <path d="M680 339q-36 7-43 38l18 13q18-20 40-24" fill="#c91f36" />
