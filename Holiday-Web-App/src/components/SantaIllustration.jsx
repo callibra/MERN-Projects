@@ -70,11 +70,11 @@ export default function SantaIllustration({ bounce, onClick, tapLabel }) {
       >
         <svg viewBox="0 0 220 220" className="h-52 w-52 drop-shadow-2xl sm:h-64 sm:w-64" aria-label="Santa Claus">
           <circle cx="110" cy="110" r="100" fill="#bae6fd" opacity="0.22" />
+          <circle cx="110" cy="118" r="46" fill="#fed7aa" />
           <path d="M55 85 C65 25, 155 25, 165 85 Z" fill="#dc2626" />
           <path d="M155 45 C180 50, 190 75, 180 90" stroke="#dc2626" strokeWidth="18" strokeLinecap="round" fill="none" />
           <circle cx="182" cy="92" r="14" fill="#ffffff" />
           <rect x="48" y="76" width="124" height="22" rx="11" fill="#ffffff" />
-          <circle cx="110" cy="118" r="46" fill="#fed7aa" />
           <circle cx="84" cy="126" r="8" fill="#fb7185" opacity="0.55" />
           <circle cx="136" cy="126" r="8" fill="#fb7185" opacity="0.55" />
           <circle cx="93" cy="110" r="5.5" fill="#1e293b" />
