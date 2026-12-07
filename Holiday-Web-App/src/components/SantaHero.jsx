@@ -11,31 +11,6 @@ const SANTA_MESSAGES = [
   'Хо, хо, хо! Кога ќе завршиш со играта, прати ми писмо подолу! ✉️',
 ];
 
-function playJingleChime() {
-  try {
-    const AudioCtx = window.AudioContext || window.webkitAudioContext;
-    if (!AudioCtx) return;
-    const ctx = new AudioCtx();
-    const notes = [659.25, 659.25, 659.25, 783.99, 523.25, 587.33, 659.25];
-    const times = [0, 0.16, 0.32, 0.52, 0.72, 0.88, 1.05];
-
-    notes.forEach((freq, idx) => {
-      const osc = ctx.createOscillator();
-      const gain = ctx.createGain();
-      osc.type = 'triangle';
-      osc.frequency.setValueAtTime(freq, ctx.currentTime + times[idx]);
-      gain.gain.setValueAtTime(0.08, ctx.currentTime + times[idx]);
-      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + times[idx] + 0.22);
-      osc.connect(gain);
-      gain.connect(ctx.destination);
-      osc.start(ctx.currentTime + times[idx]);
-      osc.stop(ctx.currentTime + times[idx] + 0.24);
-    });
-  } catch {
-    // Прелистувачот не поддржува Web Audio
-  }
-}
-
 export default function SantaHero({
   t,
   soundOn,
@@ -47,6 +22,7 @@ export default function SantaHero({
   const [msgIndex, setMsgIndex] = useState(0);
   const [bounce, setBounce] = useState(false);
   const santaAudioRef = useRef(null);
+  const newMessageAudioRef = useRef(null);
 
   useEffect(() => {
     if (!soundOn) {
@@ -59,7 +35,14 @@ export default function SantaHero({
     setMsgIndex((prev) => (prev + 1) % t.santaMessages.length);
     setBounce(true);
     setTimeout(() => setBounce(false), 450);
-    if (soundOn) playJingleChime();
+    if (soundOn && newMessageAudioRef.current) {
+      const audio = newMessageAudioRef.current;
+      audio.pause();
+      audio.currentTime = 0;
+      audio.play().catch((error) => {
+        console.error('Could not play the new-message sound:', error);
+      });
+    }
   };
 
   const handleSantaClick = () => {
@@ -90,6 +73,14 @@ export default function SantaHero({
           onError={(event) => {
             console.error('Could not load the Santa greeting:', event.currentTarget.error);
             onSantaGreetingEnd();
+          }}
+        />
+        <audio
+          ref={newMessageAudioRef}
+          src="/sound.mp3"
+          preload="auto"
+          onError={(event) => {
+            console.error('Could not load the new-message sound:', event.currentTarget.error);
           }}
         />
         <div className="mb-4 flex items-center justify-between">
