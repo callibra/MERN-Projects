@@ -1,33 +1,58 @@
-# Santa Claus — Holiday Web App
 
-An interactive holiday web app with a festive atmosphere, activities, and music for the whole family.
+<h2 align="center">🎅 Santa Claus — Holiday Web App 🎄</h2>
 
-## Features
+<p align="left">• 🎁 An interactive holiday web app with a festive atmosphere, activities, and music for the whole family.</p>
 
-- New Year countdown and animated snowfall.
-- A letter to Santa with gift selection and a personalized certificate.
-- A quiz to find out whether the user has been nice.
-- An interactive Christmas tree that users can decorate.
-- Holiday music through a YouTube player and sound effects.
-- Macedonian and English language support.
-- Responsive design for phones and desktops.
+<br>
 
-## Technologies
+<img width="1920" height="1080" alt="Capture" src="https://github.com/user-attachments/assets/c9965d7b-29d1-470b-a89f-a93d8a047503" />
 
-- **React 19** — UI components and interactivity with React Hooks.
-- **Vite 6** — development server and production builds.
-- **Tailwind CSS 4** — styling and responsive layouts.
-- **Lucide React** — icons.
-- **YouTube IFrame API** — embedded music player.
+<br>
 
-## Run Locally
+<h2 align="left">Live Preview: 🕹️</h2>
 
-Node.js is required.
+<div align="left">
+    <p>• 🖥️ <span align="center">Santa Claus — Holiday Web App</span>&nbsp;
+    <a href="#" title="Santa Claus Holiday Web App">
+       <img src="https://img.shields.io/badge/Preview-E868A6?logo=googlechrome&logoColor=fff&style=for-the-badge" height="28" style="vertical-align: middle;"/>
+    </a>
+    </p>
+</div>
+
+<h2 align="left">Features: ✨</h2>
+
+<p align="left">
+• 🎄 New Year countdown with animated snowfall.<br>
+• ✉️ A letter to Santa with gift selection and a personalized certificate.<br>
+• 🎅 Interactive quiz to find out whether you've been nice.<br>
+• 🎁 Interactive Christmas tree decoration.<br>
+• 🎵 Holiday music through a YouTube player and sound effects.<br>
+• 🌍 Macedonian and English language support.<br>
+• 📱 Fully responsive design for phones and desktops.
+</p>
+
+<h2 align="left">Languages and Tools: 🛠️</h2>
+
+<div align="left">
+    <a href="#"><img src="https://skillicons.dev/icons?i=js" width="50" height="50" /></a>&nbsp;
+    <a href="#"><img src="https://skillicons.dev/icons?i=react" width="50" height="50" /></a>&nbsp;
+    <a href="#"><img src="https://skillicons.dev/icons?i=vite" width="50" height="50" /></a>&nbsp;
+    <a href="#"><img src="https://skillicons.dev/icons?i=tailwind" width="50" height="50" /></a>&nbsp;
+    <a href="#"><img src="https://skillicons.dev/icons?i=html" width="50" height="50" /></a>&nbsp;
+    <a href="#"><img src="https://skillicons.dev/icons?i=css" width="50" height="50" /></a>&nbsp;
+</div>
+
+<h2 align="left">Run Locally: 🚀</h2>
 
 ```bash
 npm install
 npm run dev
 ```
+
+<p align="left">• Built with React 19, Vite 6, Tailwind CSS 4, Lucide React and YouTube IFrame API.</p>
+
+<!-- /////////////////////////////////////////////// Santa-Claus-Holiday-Web-App ////////////////////////////////////////////// -->
+
 
 To create and preview a production build:
 
